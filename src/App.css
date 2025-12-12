@@ -1,5 +1,13 @@
 .App {
   text-align: center;
+  border-radius: 20px;
+  border-style: double;
+  border-width: 50px;
+   width: 200px;
+   height: 200px;
+   margin-left: 500px;
+   background-color: bisque;
+   
 }
 
 button{
