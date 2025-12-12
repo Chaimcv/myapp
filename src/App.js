@@ -1,23 +1,26 @@
-import logo from './logo.svg';
+
 import './App.css';
+import React,{useState} from "react";
 
 function App() {
+  const [value,setMonth]=useState("Month");
+  const jan=function(){
+    setMonth("January");
+  }
+  const feb=function(){
+    setMonth("February");
+  }
+  const march=function(){
+    setMonth("March");
+  }
   return (
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+      <h2>{value}</h2>
+     <button onClick={jan}>January</button>
+      <button onClick={feb}>February</button>
+       <button onClick={march}>March</button>
+       
+       
     </div>
   );
 }
